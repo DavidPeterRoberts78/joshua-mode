@@ -1,0 +1,19 @@
+{
+  "name": "joshua-mode",
+  "displayName": "Joshua Mode",
+  "version": "0.2.0",
+  "description": "Claude answers in the flat teletype style of a 1980s war-games supercomputer and attaches each reply as a WAV clip spoken by a bundled, offline eSpeak NG voice.",
+  "author": {
+    "name": "Erman"
+  },
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "voice",
+    "text-to-speech",
+    "espeak",
+    "retro",
+    "roleplay",
+    "audio"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
